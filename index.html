@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Premium Proxy by Queenie — Philippine 4G mobile proxy packages.">
+  <title>Premium Proxy by Queenie</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="topbar wrap">
+    <a class="brand" href="#home"><span class="brand-mark">P</span><span>PREMIUM PROXY <small>BY QUEENIE</small></span></a>
+    <nav class="top-actions"><a class="top-link" href="#plans">View packages <span>↗</span></a><a class="top-link support-link" href="https://t.me/urkwengs" target="_blank" rel="noopener noreferrer">Telegram support ↗</a></nav>
+  </header>
+
+  <main id="home">
+    <section class="hero wrap">
+      <div class="eyebrow"><span class="dot"></span> PHILIPPINES 4G MOBILE PROXY</div>
+      <h1>Premium access.<br><em>Simply connected.</em></h1>
+      <p class="hero-copy">Explore our Philippine mobile proxy packages with clear data allowances and flexible subscription terms.</p>
+      <a class="button button-gold" href="#plans">Explore packages <span>↓</span></a>
+      <div class="hero-note">HTTP &amp; SOCKS5 · Data-based plans · 30-day billing periods</div>
+    </section>
+
+    <section class="features wrap" aria-label="Service details">
+      <article><span class="feature-icon">◎</span><div><b>Philippine mobile network</b><small>4G service, subject to carrier coverage</small></div></article>
+      <article><span class="feature-icon">↔</span><div><b>HTTP / SOCKS5</b><small>Choose a supported proxy protocol</small></div></article>
+      <article><span class="feature-icon">◷</span><div><b>Flexible durations</b><small>1, 3, 6 or 12 months</small></div></article>
+    </section>
+
+    <section class="plans-section wrap" id="plans">
+      <div class="section-heading">
+        <div><div class="eyebrow">CHOOSE YOUR DATA</div><h2>Packages &amp; pricing</h2></div>
+        <label class="currency-control">Display currency <select id="currency"><option value="USD">USD ($)</option><option value="PHP">PHP (₱)</option></select></label>
+      </div>
+      <div class="billing-options" role="group" aria-label="Subscription duration">
+        <button class="billing active" data-months="1">1 month <small>Standard</small></button>
+        <button class="billing" data-months="3">3 months <small>5% off</small></button>
+        <button class="billing" data-months="6">6 months <small>10% off</small></button>
+        <button class="billing" data-months="12">12 months <small>15% off</small></button>
+      </div>
+      <div class="plan-grid" id="planGrid">
+        <article class="plan-card" data-gb="10"><div class="plan-top"><span>STARTER</span><span class="plan-tag">10 GB</span></div><div class="price" data-price></div><p class="per-month">per month · 30-day allowance</p><ul><li>10 GB data allowance</li><li>HTTP / SOCKS5</li><li>Philippine 4G network</li></ul><button class="button button-outline choose-plan" data-gb="10">Choose Starter</button></article>
+        <article class="plan-card" data-gb="25"><div class="plan-top"><span>STANDARD</span><span class="plan-tag">25 GB</span></div><div class="price" data-price></div><p class="per-month">per month · 30-day allowance</p><ul><li>25 GB data allowance</li><li>HTTP / SOCKS5</li><li>Philippine 4G network</li></ul><button class="button button-outline choose-plan" data-gb="25">Choose Standard</button></article>
+        <article class="plan-card featured" data-gb="50"><div class="popular">POPULAR</div><div class="plan-top"><span>GROWTH</span><span class="plan-tag">50 GB</span></div><div class="price" data-price></div><p class="per-month">per month · 30-day allowance</p><ul><li>50 GB data allowance</li><li>HTTP / SOCKS5</li><li>Philippine 4G network</li></ul><button class="button button-gold choose-plan" data-gb="50">Choose Growth</button></article>
+        <article class="plan-card" data-gb="100"><div class="plan-top"><span>PREMIUM</span><span class="plan-tag">100 GB</span></div><div class="price" data-price></div><p class="per-month">per month · 30-day allowance</p><ul><li>100 GB data allowance</li><li>HTTP / SOCKS5</li><li>Philippine 4G network</li></ul><button class="button button-outline choose-plan" data-gb="100">Choose Premium</button></article>
+      </div>
+      <p class="pricing-note">Displayed package prices are benchmark placeholders and must be confirmed against service costs before accepting orders. Longer-term discounts apply to the package subtotal.</p>
+    </section>
+
+    <section class="checkout-section wrap" id="checkout">
+      <div class="checkout-intro"><div class="eyebrow">SECURE ORDER SUMMARY</div><h2>Review your order</h2><p>Choose a package and payment method. This demo prepares an order summary; live payment processing is not connected yet.</p></div>
+      <div class="checkout-card">
+        <div class="checkout-grid">
+          <label>Data package<select id="package"><option value="10">10 GB · Starter</option><option value="25">25 GB · Standard</option><option value="50" selected>50 GB · Growth</option><option value="100">100 GB · Premium</option></select></label>
+          <label>Subscription duration<select id="duration"><option value="1">1 month</option><option value="3">3 months · 5% off</option><option value="6">6 months · 10% off</option><option value="12">12 months · 15% off</option></select></label>
+          <label>Payment method
+<select id="payment">
+<option value="GCash">GCash (PHP)</option>
+<option value="BTC">Bitcoin (BTC)</option>
+<option value="USDT (SOL)">USDT (Solana)</option>
+<option value="Wise">Wise (USD)</option>
+</select>
+</label>
+<div class="payment-details" id="paymentDetails" aria-live="polite">
+<strong id="paymentTitle">GCash payment</strong>
+<p id="paymentDescription">GCash payment details will appear here.</p>
+<span id="paymentNetwork">PHP payment</span>
+</div>
+          <label>Billing country<select id="country"><option value="international">Outside the Philippines</option><option value="philippines">Philippines</option></select></label>
+        </div>
+        <div class="summary">
+          <div><span>Package subtotal</span><b id="subtotal">$149.50</b></div>
+          <div><span>Subscription discount</span><b id="discount">$0.00</b></div>
+          <div><span>Processing fee</span><b id="fee">$1.00</b></div>
+          <div class="total"><span>Total due</span><b id="total">$150.50</b></div>
+          <small id="currency-note">USD estimate. Final amount is confirmed when payment processing is configured.</small>
+        </div>
+        <a class="button button-gold full" id="prepareOrder" href="https://t.me/urkwengs" target="_blank" rel="noopener noreferrer">Contact support to avail ↗</a>
+        <p class="payment-disclaimer" id="orderMessage" aria-live="polite">No payment will be taken on this page. Payment addresses, checkout links and provider integration must be configured before launch.</p>
+      </div>
+    </section>
+
+    <section class="notice wrap"><b>Fair-use &amp; service notice</b><p>Use the service only for lawful activities and in line with the destination website's rules. Network performance and availability can vary. Package data and validity terms should be confirmed before purchase.</p></section>
+  </main>
+  <footer class="wrap footer"><a class="brand" href="#home"><span class="brand-mark">P</span><span>PREMIUM PROXY <small>BY QUEENIE</small></span></a><div class="footer-meta"><a href="https://t.me/urkwengs" target="_blank" rel="noopener noreferrer">Customer support on Telegram · @urkwengs</a><span>© <span id="year"></span> Premium Proxy by Queenie</span></div></footer>
+</body>
+</html>

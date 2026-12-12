@@ -1,0 +1,953 @@
+:root{--bg:#090b10;--panel:#11151e;--panel2:#151b25;--line:#29303b;--text:#f4f1e9;--muted:#a7acb7;--gold:#d4b477;--gold2:#f0d8a5}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#25202a 0,transparent 42%),var(--bg);color:var(--text);font-family:'DM Sans',sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 44px));margin-inline:auto}.topbar{height:88px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff12}.brand{display:flex;align-items:center;gap:12px;font-size:12px;letter-spacing:2px;font-weight:700}.brand small{display:block;color:var(--gold);font-size:9px;letter-spacing:3px;margin-top:5px}.brand-mark{width:36px;height:36px;border:1px solid var(--gold);display:grid;place-items:center;color:var(--gold);font-family:'Playfair Display',serif;font-size:23px}.top-link{font-size:13px;color:var(--muted)}.top-link span{color:var(--gold);margin-left:8px}.hero{padding:105px 0 78px;text-align:center}.eyebrow{font-size:10px;letter-spacing:2.4px;color:var(--gold);font-weight:700}.dot{display:inline-block;width:6px;height:6px;background:#8dc7a4;border-radius:50%;margin:0 8px 1px 0;box-shadow:0 0 12px #8dc7a4}.hero h1{font:600 clamp(42px,7vw,76px)/1.08 'Playfair Display',serif;letter-spacing:-1.8px;margin:24px 0}.hero h1 em{font-style:normal;color:var(--gold2)}.hero-copy{max-width:570px;margin:0 auto 30px;color:var(--muted);line-height:1.8;font-size:15px}.button{border:0;border-radius:3px;padding:14px 20px;font:700 11px 'DM Sans',sans-serif;letter-spacing:1px;text-transform:uppercase;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:14px;transition:.2s}.button-gold{background:linear-gradient(110deg,#c4a267,#ead3a1);color:#17130c}.button-gold:hover{filter:brightness(1.08);transform:translateY(-1px)}.hero-note{margin-top:22px;color:#777f8d;font-size:10px;letter-spacing:1px}.features{display:grid;grid-template-columns:repeat(3,1fr);border-block:1px solid var(--line);padding:25px 0;gap:22px}.features article{display:flex;align-items:center;gap:13px}.feature-icon{color:var(--gold);font-size:25px}.features b,.features small{display:block}.features b{font-size:12px}.features small{font-size:10px;color:var(--muted);margin-top:5px}.plans-section{padding:95px 0 80px}.section-heading{display:flex;align-items:end;justify-content:space-between;margin-bottom:27px}.section-heading h2,.checkout-intro h2{font:600 38px 'Playfair Display',serif;margin:10px 0 0}.currency-control{font-size:10px;color:var(--muted);letter-spacing:.5px}.currency-control select{display:block;margin-top:8px}.billing-options{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:20px}.billing{background:var(--panel);border:1px solid var(--line);color:var(--text);padding:14px;text-align:left;border-radius:3px;font-weight:600;cursor:pointer}.billing small{display:block;color:var(--muted);font-weight:400;margin-top:5px}.billing.active{border-color:var(--gold);background:#201d18}.billing.active small{color:var(--gold2)}.plan-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.plan-card{position:relative;background:linear-gradient(160deg,#151a24,#0f131a);border:1px solid var(--line);padding:22px 18px;border-radius:4px;min-width:0}.plan-card.featured{border-color:#a88a55;box-shadow:0 0 30px #d4b4770c}.popular{position:absolute;top:-10px;right:14px;background:var(--gold);color:#17130c;padding:5px 9px;font-size:8px;letter-spacing:1px;font-weight:700}.plan-top{display:flex;justify-content:space-between;align-items:center;font-size:10px;letter-spacing:1.3px;color:var(--muted);font-weight:700}.plan-tag{color:var(--gold2);border:1px solid #6c5b3c;padding:5px 7px}.price{font:600 31px 'Playfair Display',serif;margin-top:27px}.per-month{font-size:10px;color:var(--muted);margin:5px 0 22px}.plan-card ul{padding:17px 0 20px;border-top:1px solid var(--line);list-style:none;margin:0 0 15px}.plan-card li{font-size:11px;color:#c4c7ce;margin:10px 0}.plan-card li:before{content:'✓';color:var(--gold);margin-right:9px}.button-outline{width:100%;border:1px solid #736344;background:transparent;color:var(--gold2)}.button-outline:hover{background:#292316}.pricing-note{font-size:10px;line-height:1.7;color:#818895;margin-top:17px}.checkout-section{padding:72px 0;display:grid;grid-template-columns:.8fr 1.2fr;gap:55px;align-items:start;border-top:1px solid var(--line)}.checkout-intro p{color:var(--muted);font-size:13px;line-height:1.8;max-width:330px}.checkout-card{background:var(--panel);border:1px solid var(--line);padding:25px;border-radius:4px}.checkout-grid{display:grid;grid-template-columns:1fr 1fr;gap:17px}.checkout-grid label{font-size:10px;color:var(--muted);letter-spacing:.5px}select{width:100%;background:#0b0f16;color:var(--text);border:1px solid #343c49;border-radius:3px;padding:12px 10px;margin-top:8px;font:12px 'DM Sans',sans-serif}.summary{margin:24px 0 18px;padding:18px 0;border-block:1px solid var(--line)}.summary div{display:flex;justify-content:space-between;margin:11px 0;font-size:12px;color:var(--muted)}.summary b{color:var(--text);font-weight:600}.summary .total{font-size:15px;color:var(--text);padding-top:12px;border-top:1px solid var(--line)}.summary .total b{color:var(--gold2);font-size:20px}.summary small{color:#858c99;font-size:9px}.full{width:100%}.payment-disclaimer{font-size:10px;line-height:1.6;color:#8d95a2;margin-bottom:0}.notice{border:1px solid var(--line);padding:20px 22px;margin-bottom:70px;background:#0d1118}.notice b{font-size:11px;color:var(--gold2)}.notice p{font-size:10px;color:var(--muted);line-height:1.7;margin-bottom:0}.footer{border-top:1px solid var(--line);padding:25px 0 35px;display:flex;align-items:center;justify-content:space-between}.footer>span{font-size:10px;color:#777f8d}@media(max-width:900px){.plan-grid{grid-template-columns:repeat(2,1fr)}.checkout-section{grid-template-columns:1fr;gap:25px}.checkout-intro p{max-width:600px}}@media(max-width:600px){.wrap{width:min(100% - 30px,500px)}.topbar{height:72px}.top-link{font-size:11px}.hero{padding:78px 0 60px}.hero h1{font-size:48px}.features{grid-template-columns:1fr;gap:18px}.plans-section{padding:70px 0 55px}.section-heading{align-items:start;gap:18px;flex-direction:column}.section-heading h2,.checkout-intro h2{font-size:33px}.billing-options{grid-template-columns:repeat(2,1fr)}.plan-grid{grid-template-columns:1fr}.plan-card{padding:22px}.checkout-card{padding:17px}.checkout-grid{grid-template-columns:1fr}.footer{align-items:flex-start;gap:20px;flex-direction:column}}
+
+/* Header and footer support links */
+.top-actions{display:flex;align-items:center;gap:22px}
+.support-link{color:var(--gold, #d7b77b)}
+.footer-meta{display:flex;flex-direction:column;align-items:flex-end;gap:7px;text-align:right}
+.footer-meta a{color:var(--gold, #d7b77b);text-decoration:none}
+.footer-meta a:hover,.top-link:hover{text-decoration:underline}
+@media(max-width:640px){.top-actions{gap:12px}.support-link{font-size:.82rem}.footer{gap:16px;align-items:flex-start}.footer-meta{align-items:flex-start;text-align:left}}
+
+/* Luxury ivory and champagne background */
+body {
+  background-color: #F8F6F0;
+  background-image:
+    radial-gradient(ellipse at 10% 8%, rgba(201,174,128,.20), transparent 38%),
+    radial-gradient(ellipse at 90% 25%, rgba(222,207,180,.30), transparent 42%),
+    radial-gradient(ellipse at 50% 85%, rgba(201,174,128,.12), transparent 45%),
+    linear-gradient(135deg, #FBFAF7 0%, #F4F0E7 50%, #FBFAF7 100%);
+  background-attachment: fixed;
+  background-size: cover;
+}
+
+header {
+  background: rgba(255,255,255,.72);
+  backdrop-filter: blur(12px);
+}
+
+.plan-card,
+.checkout-card,
+.feature {
+  background: rgba(255,255,255,.94);
+  border-color: #E8DFCF;
+}
+
+button,
+.button {
+  transition: background .2s ease, transform .2s ease;
+}
+
+button:hover,
+.button:hover {
+  transform: translateY(-2px);
+}
+
+
+/* Rich luxury background with stronger contrast */
+body {
+  background-color: #D8CBB7;
+  background-image:
+    radial-gradient(ellipse at 15% 10%, rgba(255,255,255,.28), transparent 35%),
+    radial-gradient(ellipse at 85% 75%, rgba(130,101,65,.20), transparent 45%),
+    linear-gradient(135deg, #D8CBB7 0%, #C5B49B 48%, #E1D5C2 100%);
+  background-attachment: fixed;
+  color: #24211D;
+}
+
+header {
+  background: #24211D;
+  color: #FFFFFF;
+  border-bottom: 1px solid #B99A68;
+}
+
+header a,
+header h1,
+header h2 {
+  color: #FFFFFF;
+}
+
+.plan-card,
+.checkout-card,
+.feature {
+  background: #FFFFFF;
+  color: #24211D;
+  border: 1px solid #B9A27F;
+  box-shadow: 0 8px 25px rgba(45,35,24,.12);
+}
+
+h1, h2, h3, p, label {
+  color: #24211D;
+}
+
+button,
+.button {
+  background: #9B7948;
+  color: #FFFFFF;
+  border: 1px solid #876638;
+}
+
+button:hover,
+.button:hover {
+  background: #765A35;
+}
+
+input, select {
+  background: #FFFFFF;
+  color: #24211D;
+  border: 1px solid #B9A27F;
+}
+
+
+/* Larger brand and more spacious layout */
+header {
+  padding: 24px 5%;
+  min-height: 90px;
+}
+
+header h1,
+.logo,
+.brand,
+.site-title {
+  font-size: clamp(28px, 3.5vw, 42px);
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  line-height: 1.2;
+}
+
+header h2 {
+  font-size: 25px;
+}
+
+h1 {
+  font-size: clamp(34px, 4vw, 48px);
+  line-height: 1.2;
+}
+
+h2 {
+  font-size: clamp(26px, 3vw, 34px);
+}
+
+h3 {
+  font-size: 22px;
+}
+
+p, label, input, select {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.plan-card,
+.checkout-card,
+.feature {
+  padding: 28px;
+}
+
+button,
+.button {
+  padding: 14px 24px;
+  font-size: 16px;
+}
+
+
+/* Larger brand and more spacious layout */
+header {
+  padding: 24px 5%;
+  min-height: 90px;
+}
+
+header h1,
+.logo,
+.brand,
+.site-title {
+  font-size: clamp(28px, 3.5vw, 42px);
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  line-height: 1.2;
+}
+
+header h2 {
+  font-size: 25px;
+}
+
+h1 {
+  font-size: clamp(34px, 4vw, 48px);
+  line-height: 1.2;
+}
+
+h2 {
+  font-size: clamp(26px, 3vw, 34px);
+}
+
+h3 {
+  font-size: 22px;
+}
+
+p, label, input, select {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.plan-card,
+.checkout-card,
+.feature {
+  padding: 28px;
+}
+
+button,
+.button {
+  padding: 14px 24px;
+  font-size: 16px;
+}
+
+
+/* Improve text readability */
+body {
+  color: #211D18;
+}
+
+h1, h2, h3, h4, p, label, li, span {
+  color: #211D18;
+}
+
+header,
+header h1,
+header h2,
+header a,
+header p {
+  color: #FFFFFF;
+}
+
+.plan-card,
+.checkout-card,
+.feature {
+  color: #211D18;
+}
+
+.plan-card h1,
+.plan-card h2,
+.plan-card h3,
+.checkout-card h1,
+.checkout-card h2,
+.checkout-card h3,
+.feature h2,
+.feature h3 {
+  color: #211D18;
+}
+
+input, select, option {
+  color: #211D18;
+  background-color: #FFFFFF;
+}
+
+button, .button {
+  background-color: #806039;
+  color: #FFFFFF;
+  font-weight: 700;
+}
+
+button:hover, .button:hover {
+  background-color: #624725;
+  color: #FFFFFF;
+}
+
+
+/* Deep luxury theme - high contrast */
+body {
+  background: linear-gradient(135deg, #171614, #29251F, #171614) !important;
+  color: #FFFFFF !important;
+}
+
+header {
+  background: #11100F !important;
+  border-bottom: 2px solid #B99A68 !important;
+}
+
+header h1,
+header h2,
+header a,
+header p {
+  color: #E6C995 !important;
+}
+
+h1, h2, h3, h4, p, label, li, span {
+  color: #FFFFFF !important;
+}
+
+.plan-card,
+.checkout-card,
+.feature {
+  background: #302B24 !important;
+  color: #FFFFFF !important;
+  border: 1px solid #9D8054 !important;
+  box-shadow: 0 8px 25px rgba(0,0,0,.35) !important;
+}
+
+.plan-card *,
+.checkout-card *,
+.feature * {
+  color: #FFFFFF !important;
+}
+
+input, select, option {
+  background: #F7F5F0 !important;
+  color: #171614 !important;
+  border: 1px solid #B99A68 !important;
+}
+
+button, .button {
+  background: #B99A68 !important;
+  color: #171614 !important;
+  border: 1px solid #D6B982 !important;
+  font-weight: 800 !important;
+}
+
+button:hover, .button:hover {
+  background: #D6B982 !important;
+}
+
+
+/* Light champagne luxury theme */
+body {
+  background-color: #D8CBB7 !important;
+  background-image:
+    radial-gradient(ellipse at 15% 10%, rgba(255,255,255,.28), transparent 35%),
+    radial-gradient(ellipse at 85% 75%, rgba(130,101,65,.20), transparent 45%),
+    linear-gradient(135deg, #D8CBB7 0%, #C5B49B 48%, #E1D5C2 100%) !important;
+  background-attachment: fixed;
+  color: #24211D !important;
+}
+
+header {
+  background: #24211D !important;
+  border-bottom: 1px solid #B99A68 !important;
+}
+
+header h1, header h2, header a, header p {
+  color: #FFFFFF !important;
+}
+
+.plan-card, .checkout-card, .feature {
+  background: #FFFFFF !important;
+  color: #24211D !important;
+  border: 1px solid #B9A27F !important;
+  box-shadow: 0 8px 25px rgba(45,35,24,.12) !important;
+}
+
+body h1, body h2, body h3, body h4,
+body p, body label, body li, body span {
+  color: #24211D;
+}
+
+input, select, option {
+  background: #FFFFFF !important;
+  color: #24211D !important;
+  border: 1px solid #B9A27F !important;
+}
+
+button, .button {
+  background: #9B7948 !important;
+  color: #FFFFFF !important;
+  border: 1px solid #876638 !important;
+}
+
+header h1, .logo, .brand, .site-title {
+  font-size: clamp(28px, 3.5vw, 42px) !important;
+  font-weight: 800 !important;
+  letter-spacing: 1.5px !important;
+}
+
+
+/* FINAL READABILITY OVERRIDE */
+body {
+  background: linear-gradient(135deg, #D8CBB7, #C5B49B, #E1D5C2) !important;
+  color: #211D18 !important;
+}
+
+body * {
+  text-shadow: none !important;
+}
+
+header {
+  background: #24211D !important;
+  color: #FFFFFF !important;
+}
+
+header * {
+  color: #FFFFFF !important;
+}
+
+.plan-card,
+.checkout-card,
+.feature {
+  background: #FFFFFF !important;
+  color: #211D18 !important;
+  border: 1px solid #9B7948 !important;
+}
+
+.plan-card *,
+.checkout-card *,
+.feature * {
+  color: #211D18 !important;
+}
+
+body > *:not(header),
+main,
+section,
+footer {
+  color: #211D18 !important;
+}
+
+body h1,
+body h2,
+body h3,
+body h4,
+body p,
+body label,
+body li,
+body small,
+body strong {
+  color: #211D18 !important;
+}
+
+button,
+.button {
+  background: #76552F !important;
+  color: #FFFFFF !important;
+  font-weight: 700 !important;
+}
+
+input,
+select,
+option {
+  background: #FFFFFF !important;
+  color: #211D18 !important;
+  border: 1px solid #76552F !important;
+}
+
+
+/* Header and brand visibility */
+header {
+  background: #24211D !important;
+  padding: 26px 5% !important;
+}
+
+header * {
+  color: #FFFFFF !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+header h1,
+header .logo,
+header .brand,
+header .site-title {
+  font-size: clamp(30px, 4vw, 44px) !important;
+  font-weight: 900 !important;
+  color: #FFFFFF !important;
+  letter-spacing: 1.5px !important;
+}
+
+header span,
+header small,
+header p {
+  color: #E6C995 !important;
+  font-size: 17px !important;
+  font-weight: 800 !important;
+  opacity: 1 !important;
+}
+
+
+/* Main Philippine Mobile Proxy headline */
+.hero h1 {
+  font-size: clamp(42px, 6vw, 68px) !important;
+  font-weight: 900 !important;
+  line-height: 1.12 !important;
+  letter-spacing: -1px !important;
+  color: #24211D !important;
+  max-width: 950px;
+}
+
+.hero h1 span {
+  color: #806039 !important;
+}
+
+.hero .brand,
+header .brand {
+  font-size: 30px !important;
+  font-weight: 900 !important;
+}
+
+.brand small {
+  display: block !important;
+  color: #E6C995 !important;
+  font-size: 17px !important;
+  font-weight: 900 !important;
+  letter-spacing: 3px !important;
+  margin-top: 5px !important;
+}
+
+
+/* Warm ivory luxury background with champagne glow and gold grid */
+body {
+  background-color: #F4EFE5 !important;
+  background-image:
+    radial-gradient(ellipse at 15% 10%, rgba(222,190,133,.32), transparent 38%),
+    radial-gradient(ellipse at 85% 35%, rgba(255,255,255,.85), transparent 42%),
+    linear-gradient(rgba(177,145,91,.075) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(177,145,91,.075) 1px, transparent 1px),
+    linear-gradient(135deg, #F8F4EC, #E9DFCE, #F7F2E9) !important;
+  background-size:
+    auto,
+    auto,
+    48px 48px,
+    48px 48px,
+    auto !important;
+  background-attachment: fixed !important;
+  color: #25211B !important;
+}
+
+/* Readable white cards */
+.plan-card,
+.checkout-card,
+.feature {
+  background: rgba(255,255,255,.97) !important;
+  color: #25211B !important;
+  border: 1px solid #D2B987 !important;
+  box-shadow: 0 12px 30px rgba(75,55,29,.10) !important;
+}
+
+/* Dark readable text */
+.plan-card *,
+.checkout-card *,
+.feature * {
+  color: #25211B !important;
+}
+
+/* Gold buttons */
+button,
+.button {
+  background: #987747 !important;
+  color: #FFFFFF !important;
+  border-color: #987747 !important;
+}
+
+
+/* Premium payment information panel */
+.payment-details {
+  display: block;
+  margin: 20px 0;
+  padding: 25px;
+  background: linear-gradient(135deg, #252A32, #343B45);
+  border: 1px solid #C6A46A;
+  border-radius: 16px;
+  box-shadow: 0 12px 28px rgba(20,25,32,.16);
+  color: #FFFFFF;
+}
+
+.payment-details strong {
+  display: block;
+  font-size: 21px;
+  font-weight: 800;
+  color: #E5C68D !important;
+  margin-bottom: 12px;
+}
+
+.payment-details p {
+  color: #FFFFFF !important;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.payment-details span {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 8px 13px;
+  border-radius: 20px;
+  background: rgba(230,198,141,.15);
+  color: #E5C68D !important;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+
+/* FINAL DARK LUXURY THEME */
+body {
+  background: #17191E !important;
+  color: #F5F1E8 !important;
+}
+
+main, section, footer {
+  color: #F5F1E8 !important;
+}
+
+header {
+  background: #101216 !important;
+  border-bottom: 1px solid #B99A68 !important;
+}
+
+header *, footer * {
+  color: #F5F1E8 !important;
+}
+
+/* Large hero headline */
+.hero h1 {
+  color: #F5F1E8 !important;
+  font-size: clamp(48px, 7vw, 82px) !important;
+  font-weight: 900 !important;
+  line-height: 1.08 !important;
+  letter-spacing: -1.5px !important;
+  max-width: 1100px !important;
+}
+
+.hero h1 span {
+  color: #D9BD8C !important;
+}
+
+.hero p {
+  color: #E5E0D6 !important;
+  font-size: clamp(17px, 2vw, 21px) !important;
+  line-height: 1.8 !important;
+}
+
+.hero .eyebrow,
+.hero .subtitle {
+  color: #D9BD8C !important;
+}
+
+/* Premium dark cards */
+.plan-card,
+.checkout-card,
+.feature {
+  background: linear-gradient(145deg, #252932, #1C2027) !important;
+  color: #F5F1E8 !important;
+  border: 1px solid #756044 !important;
+  box-shadow: 0 15px 40px rgba(0,0,0,.28) !important;
+}
+
+.plan-card *,
+.checkout-card *,
+.feature * {
+  color: #F5F1E8 !important;
+}
+
+.plan-card .price,
+.plan-card [data-price] {
+  color: #E3C58F !important;
+}
+
+/* Gold buttons */
+button, .button {
+  background: linear-gradient(135deg, #C4A16A, #8F6B3E) !important;
+  color: #17191E !important;
+  border: 1px solid #D8BC8B !important;
+  font-weight: 800 !important;
+}
+
+/* Readable form fields */
+input, select, option {
+  background: #252932 !important;
+  color: #FFFFFF !important;
+  border: 1px solid #88704D !important;
+}
+
+/* Payment panel */
+.payment-details {
+  background: linear-gradient(135deg, #252932, #343B45) !important;
+  color: #FFFFFF !important;
+}
+
+.payment-details strong,
+.payment-details span {
+  color: #E5C68D !important;
+}
+
+.payment-details p {
+  color: #FFFFFF !important;
+}
+
+/* Footer and supporting text */
+footer {
+  background: #101216 !important;
+  border-top: 1px solid #756044 !important;
+}
+
+footer a {
+  color: #D9BD8C !important;
+}
+
+.payment-disclaimer,
+.disclaimer,
+small {
+  color: #C5C5C5 !important;
+  line-height: 1.7 !important;
+}
+
+
+/* CHECKOUT READABILITY FIX */
+.checkout-card {
+  background: #F5F0E6 !important;
+  color: #25211B !important;
+  border: 1px solid #C5A875 !important;
+}
+
+.checkout-card label,
+.checkout-card .summary,
+.checkout-card .summary span,
+.checkout-card .summary b,
+.checkout-card > p {
+  color: #25211B !important;
+}
+
+.checkout-card select,
+.checkout-card input,
+.checkout-card option {
+  background: #FFFFFF !important;
+  color: #25211B !important;
+  border: 1px solid #9A7A4C !important;
+}
+
+.checkout-card .payment-details {
+  background: #242932 !important;
+  color: #FFFFFF !important;
+}
+
+.checkout-card .payment-details strong,
+.checkout-card .payment-details span {
+  color: #E5C68D !important;
+}
+
+.checkout-card .payment-details p {
+  color: #FFFFFF !important;
+}
+
+.checkout-card .summary .total,
+.checkout-card .summary .total span,
+.checkout-card .summary .total b {
+  color: #76552F !important;
+  font-weight: 900 !important;
+}
+
+.checkout-card #currency-note,
+.checkout-card .payment-disclaimer {
+  color: #55514A !important;
+}
+
+.notice {
+  background: #F5F0E6 !important;
+  color: #25211B !important;
+  padding: 25px !important;
+  border: 1px solid #C5A875 !important;
+  border-radius: 16px !important;
+}
+
+.notice b,
+.notice p {
+  color: #25211B !important;
+}
+
+.footer {
+  background: #101216 !important;
+  color: #F5F1E8 !important;
+}
+
+.footer * {
+  color: #F5F1E8 !important;
+}
+
+.footer a {
+  color: #E5C68D !important;
+}
+
+
+/* FINAL LIGHT LUXURY DESIGN */
+body {
+  background: #F7F2E9 !important;
+  color: #34302A !important;
+  font-weight: 600 !important;
+}
+
+main, section {
+  color: #34302A !important;
+}
+
+header, footer {
+  background: #EDE3D3 !important;
+  color: #34302A !important;
+  border-color: #D6BC91 !important;
+}
+
+header *, footer * {
+  color: #34302A !important;
+  font-weight: 800 !important;
+}
+
+.brand, .brand small {
+  color: #8A683D !important;
+  font-weight: 900 !important;
+}
+
+.hero h1 {
+  color: #34302A !important;
+  font-size: clamp(46px, 7vw, 82px) !important;
+  font-weight: 900 !important;
+  line-height: 1.1 !important;
+}
+
+.hero h1 span,
+.hero .eyebrow {
+  color: #8A683D !important;
+  font-weight: 900 !important;
+}
+
+.hero p, p, label, li {
+  color: #34302A !important;
+  font-weight: 700 !important;
+  line-height: 1.75 !important;
+}
+
+h2, h3, h4, strong, b {
+  color: #8A683D !important;
+  font-weight: 900 !important;
+}
+
+.plan-card, .checkout-card, .feature {
+  background: #FFFFFF !important;
+  color: #34302A !important;
+  border: 1px solid #D6BC91 !important;
+  box-shadow: 0 12px 30px rgba(90,65,35,.10) !important;
+}
+
+.plan-card *, .checkout-card *, .feature * {
+  color: #34302A !important;
+  font-weight: 700 !important;
+}
+
+.plan-card .price, .plan-card [data-price] {
+  color: #8A683D !important;
+  font-weight: 900 !important;
+}
+
+.payment-details {
+  background: #F0E6D6 !important;
+  color: #34302A !important;
+  border: 1px solid #C5A875 !important;
+}
+
+.payment-details strong,
+.payment-details span {
+  color: #8A683D !important;
+  font-weight: 900 !important;
+}
+
+.payment-details p {
+  color: #34302A !important;
+  font-weight: 700 !important;
+}
+
+input, select, option {
+  background: #FFFFFF !important;
+  color: #34302A !important;
+  font-weight: 700 !important;
+  border: 1px solid #B99A68 !important;
+}
+
+button, .button {
+  background: #8A683D !important;
+  color: #FFFFFF !important;
+  font-weight: 900 !important;
+  border: 1px solid #8A683D !important;
+}
+
+.notice {
+  background: #EFE6D8 !important;
+  color: #34302A !important;
+  border: 1px solid #D6BC91 !important;
+}
+
+.notice * {
+  color: #34302A !important;
+  font-weight: 700 !important;
+}
+
+.payment-disclaimer, .disclaimer, small {
+  color: #716B62 !important;
+  font-weight: 600 !important;
+}
+
+footer a {
+  color: #8A683D !important;
+  font-weight: 900 !important;
+}
+
+
+/* BRAND AND NAVIGATION VISIBILITY */
+.brand {
+  color: #29251F !important;
+  font-size: clamp(25px, 3vw, 36px) !important;
+  font-weight: 900 !important;
+  letter-spacing: 1px !important;
+}
+
+.brand span,
+.brand small {
+  color: #29251F !important;
+  font-weight: 900 !important;
+}
+
+.brand small {
+  font-size: 17px !important;
+  letter-spacing: 3px !important;
+}
+
+header nav a,
+.footer-meta a {
+  color: #29251F !important;
+  font-size: 17px !important;
+  font-weight: 900 !important;
+  text-decoration: none !important;
+}
+
+header nav a:hover,
+.footer-meta a:hover {
+  color: #8A683D !important;
+}
+
+.footer-meta {
+  font-size: 16px !important;
+  font-weight: 800 !important;
+}
+
+
+/* Keep footer styling separate from top navigation */
+footer .brand {
+  font-size: inherit !important;
+  letter-spacing: normal !important;
+}
+
+footer .brand small {
+  font-size: inherit !important;
+  letter-spacing: normal !important;
+}
+
+footer .footer-meta a {
+  font-size: inherit !important;
+  color: #8A683D !important;
+}
+
+
+/* Keep footer styling separate from top navigation */
+footer .brand {
+  font-size: inherit !important;
+  letter-spacing: normal !important;
+}
+
+footer .brand small {
+  font-size: inherit !important;
+  letter-spacing: normal !important;
+}
+
+footer .footer-meta a {
+  font-size: inherit !important;
+  color: #8A683D !important;
+}
+
